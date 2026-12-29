@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "gu_c01",
+    "chunk_id": "gu_c01",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "摘要",
+    "subsection": null,
+    "page": 189,
+    "chunk_type": "abstract",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。本文基于2020年8月24日创业板涨跌幅限制由10%扩大到20%这一政策变化建立准自然实验，从市场层面与公司事件层面探讨交易限制放宽的外生冲击下市场定价效率的变化。研究发现，涨跌幅限制放宽政策实施后，股票价格能更灵敏地反映公开市场信息，更多地包含公司层面特质信息，整体市场定价效率显著提升。进一步研究表明，涨跌幅限制放宽有效缓解了交易干扰问题，避免了过度交易行为延后，缓解了波动性外溢与价格发现延迟。异质性分析表明，定价效率改善在低信息透明度公司中更为显著。",
+    "text": "本文基于2020年8月24日创业板涨跌幅限制由10%扩大到20%这一政策变化建立准自然实验，从市场层面与公司事件层面探讨交易限制放宽的外生冲击下市场定价效率的变化。研究发现，涨跌幅限制放宽政策实施后，股票价格能更灵敏地反映公开市场信息，更多地包含公司层面特质信息，整体市场定价效率显著提升。进一步研究表明，涨跌幅限制放宽有效缓解了交易干扰问题，避免了过度交易行为延后，缓解了波动性外溢与价格发现延迟。异质性分析表明，定价效率改善在低信息透明度公司中更为显著。",
+    "search_summary": "基于2020年创业板涨跌幅10%→20%的准自然实验，发现放宽交易限制显著提升市场定价效率，缓解交易干扰、波动外溢与价格发现推迟。",
+    "keywords": [
+      "交易限制",
+      "定价效率",
+      "准自然实验",
+      "涨跌幅限制",
+      "创业板"
+    ],
+    "question_coverage": [
+      "涨跌幅限制放宽如何影响定价效率？"
+    ],
+    "evidence_quote": "涨跌幅限制放宽政策实施后，股票价格能更灵敏地反映公开市场信息……整体市场定价效率显著提升。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c02",
+    "chunk_id": "gu_c02",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "一、引言",
+    "subsection": null,
+    "page": 189,
+    "chunk_type": "introduction",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。交易价格限制是金融市场常见的一种风险平抑机制。我国A股市场自建立以来就引入了以涨跌停制度为代表的交易价格限制机制，1996年确立的10%涨跌幅限制一直延续。2019年7月22日科创板首次实施20%的涨跌幅限制，该交易约束放宽率先在深市创业板配套推广。研究该政策约束放宽能否在维护市场稳定的同时提高市场定价效率，将为后续推广交易约束改革提供理论与现实依据。",
+    "text": "交易价格限制是金融市场常见的一种风险平抑机制。我国A股市场自建立以来就引入了以涨跌停制度为代表的交易价格限制机制，1996年确立的10%涨跌幅限制一直延续。2019年7月22日科创板首次实施20%的涨跌幅限制，该交易约束放宽率先在深市创业板配套推广。研究该政策约束放宽能否在维护市场稳定的同时提高市场定价效率，将为后续推广交易约束改革提供理论与现实依据。",
+    "search_summary": "我国A股1996年起实行10%涨跌停限制，科创板与创业板相继放宽至20%，为研究交易约束改革提供背景。",
+    "keywords": [
+      "涨跌停制度",
+      "交易价格限制",
+      "创业板",
+      "科创板",
+      "市场化改革"
+    ],
+    "question_coverage": [
+      "我国涨跌幅限制的制度背景是什么？"
+    ],
+    "evidence_quote": "研究该政策约束放宽是否能在维护市场稳定的同时提高市场定价效率。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c03",
+    "chunk_id": "gu_c03",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "二、研究假说与实证设计",
+    "subsection": "（一）研究假说",
+    "page": 190,
+    "chunk_type": "hypothesis",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。Kim and Rhee(1997)提出交易干扰、价格发现推迟和股票价格波动外溢三种假说，解释价格限制对市场效率的抑制机制。据此本文提出假说1：涨跌幅限制放宽将缓解交易干扰，提升股票市场定价效率；以及假说2：对于低信息透明度公司，涨跌幅限制放宽更有助于其提升定价效率。",
+    "text": "Kim and Rhee(1997)提出交易干扰、价格发现推迟和股票价格波动外溢三种假说，解释价格限制对市场效率的抑制机制。据此本文提出假说1：涨跌幅限制放宽将缓解交易干扰，提升股票市场定价效率；以及假说2：对于低信息透明度公司，涨跌幅限制放宽更有助于其提升定价效率。",
+    "search_summary": "基于Kim and Rhee(1997)三假说提出：放宽涨跌幅缓解交易干扰提升定价效率（H1），低信息透明度公司改善更显著（H2）。",
+    "keywords": [
+      "交易干扰",
+      "价格发现推迟",
+      "波动外溢",
+      "研究假说",
+      "信息透明度"
+    ],
+    "question_coverage": [
+      "本文提出哪些研究假说？"
+    ],
+    "evidence_quote": "假说1：涨跌幅限制放宽将缓解交易干扰，提升股票市场定价效率。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c04",
+    "chunk_id": "gu_c04",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "二、研究假说与实证设计",
+    "subsection": "（二）实证设计",
+    "page": 191,
+    "chunk_type": "method",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。本文以市场模型 R_it = α_i + β_i·R_Mt + ε_it 估计的β系数与拟合优度R²作为定价效率代理变量。β越大表示个股收益率对市场信息敏感度越高；R²越低表示股票价格包含更多公司特质信息。根据假说1，涨跌幅限制放宽后β应显著高于政策前、R²应显著低于政策前。同时按非负（非正）市场收益估计不同市场状态下的β+/β-与R²+/R²-。",
+    "text": "本文以市场模型 R_it = α_i + β_i·R_Mt + ε_it 估计的β系数与拟合优度R²作为定价效率代理变量。β越大表示个股收益率对市场信息敏感度越高；R²越低表示股票价格包含更多公司特质信息。根据假说1，涨跌幅限制放宽后β应显著高于政策前、R²应显著低于政策前。同时按非负（非正）市场收益估计不同市场状态下的β+/β-与R²+/R²-。",
+    "search_summary": "以市场模型β系数与R²作为定价效率代理变量，β越大信息敏感度越高、R²越低特质信息越多。",
+    "keywords": [
+      "市场模型",
+      "β系数",
+      "R²",
+      "定价效率代理",
+      "特质信息"
+    ],
+    "question_coverage": [
+      "如何度量定价效率？"
+    ],
+    "evidence_quote": "涨跌幅限制放宽后，β显著高于政策实施前，而R²显著低于政策实施前。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c05",
+    "chunk_id": "gu_c05",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "二、研究假说与实证设计",
+    "subsection": "（二）实证设计",
+    "page": 191,
+    "chunk_type": "method",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。以创业板上市股票作为处理组，按行业与市值相近原则应用PSM方法匹配中小板存量股作为对照组，构建双重差分模型 Efficiency_it = α + β1·Post_t + β2·Treat_i + β3·Post×Treat_it + γ·Controls_it + ε_it。其中因变量Efficiency包含定价效率指标β与R²，Post为政策虚拟变量，Post×Treat系数β3衡量政策前后定价效率变化的差异（双重差分值）。标准误在公司层面聚类调整。",
+    "text": "以创业板上市股票作为处理组，按行业与市值相近原则应用PSM方法匹配中小板存量股作为对照组，构建双重差分模型 Efficiency_it = α + β1·Post_t + β2·Treat_i + β3·Post×Treat_it + γ·Controls_it + ε_it。其中因变量Efficiency包含定价效率指标β与R²，Post为政策虚拟变量，Post×Treat系数β3衡量政策前后定价效率变化的差异（双重差分值）。标准误在公司层面聚类调整。",
+    "search_summary": "以创业板为处理组、PSM匹配中小板为对照组，构建双重差分模型识别政策效应，标准误在公司层面聚类。",
+    "keywords": [
+      "双重差分",
+      "DID",
+      "倾向得分匹配",
+      "PSM",
+      "处理组"
+    ],
+    "question_coverage": [
+      "本文的识别策略是什么？"
+    ],
+    "evidence_quote": "Post×Treat系数值衡量了政策前后定价效率变化的差异（即双重差分值）。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c06",
+    "chunk_id": "gu_c06",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "三、数据来源",
+    "subsection": null,
+    "page": 192,
+    "chunk_type": "method",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。本文从国泰安（CSMAR）和万得（Wind）提取创业板上市公司2020年之后的日度交易数据、公司基本指标、市场信息和市场指数等数据，并从CSMAR高频数据库提取日内高频数据。剔除金融股、ST股、退市股、上市未满一年及价格过低等样本。",
+    "text": "本文从国泰安（CSMAR）和万得（Wind）提取创业板上市公司2020年之后的日度交易数据、公司基本指标、市场信息和市场指数等数据，并从CSMAR高频数据库提取日内高频数据。剔除金融股、ST股、退市股、上市未满一年及价格过低等样本。",
+    "search_summary": "数据来自CSMAR与Wind，提取创业板2020年后日度交易数据与高频数据，剔除金融股、ST、退市等样本。",
+    "keywords": [
+      "CSMAR",
+      "Wind",
+      "日度数据",
+      "高频数据",
+      "样本筛选"
+    ],
+    "question_coverage": [
+      "数据来源与样本如何筛选？"
+    ],
+    "evidence_quote": "从国泰安（CSMAR）和万得（Wind）提取创业板上市公司2020年之后的日度交易数据。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c07",
+    "chunk_id": "gu_c07",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "四、基准实证结果",
+    "subsection": "（一）涨跌幅限制放宽与市场整体定价效率",
+    "page": 193,
+    "chunk_type": "result",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。政策实施前β系数均值为0.78，政策实施后上升至0.97，t检验显示后者在1%水平上显著高于前者；无论市场上升还是下行状态，政策后β值均显著高于政策前。政策实施前R²均值为50.2%，放宽后R²均值下降至44.1%，在1%水平上显著降低。双重差分结果（表3）显示，交乘项Post×Treat对β的系数为0.087、对R²的系数为-0.031，均在1%水平显著。结果表明放宽涨跌幅限制后，股票价格对公共信息反应更灵敏、包含更多公司特质信息，支持假说1。",
+    "text": "政策实施前β系数均值为0.78，政策实施后上升至0.97，t检验显示后者在1%水平上显著高于前者；无论市场上升还是下行状态，政策后β值均显著高于政策前。政策实施前R²均值为50.2%，放宽后R²均值下降至44.1%，在1%水平上显著降低。双重差分结果（表3）显示，交乘项Post×Treat对β的系数为0.087、对R²的系数为-0.031，均在1%水平显著。结果表明放宽涨跌幅限制后，股票价格对公共信息反应更灵敏、包含更多公司特质信息，支持假说1。",
+    "search_summary": "政策后β由0.78升至0.97、R²由50.2%降至44.1%（均1%显著），DID交乘项β=0.087、R²=-0.031，支持H1。",
+    "keywords": [
+      "β系数",
+      "R²",
+      "DID",
+      "定价效率提升",
+      "基准结果"
+    ],
+    "question_coverage": [
+      "政策后定价效率如何变化？"
+    ],
+    "evidence_quote": "政策实施前β系数均值为0.78，而政策实施后β系数均值上升至0.97……R²的均值在政策后显著下降。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c08",
+    "chunk_id": "gu_c08",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "四、基准实证结果",
+    "subsection": "（二）异质性分析",
+    "page": 195,
+    "chunk_type": "result",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。为检验假说2，从五个维度衡量公司信息透明度特征，构造信息透明度综合指标InfoScore分组。低InfoScore组政策前β均值0.727、R²均值0.477；政策后β升至0.994（变动0.267，1%显著为正）、R²降至0.406（变动-0.071，1%显著为负）。高InfoScore组β同样上升、R²下降，但幅度较小。回归结果显示Post×Low_InfoScore对β系数为正、对R²系数为负且显著，表明低信息透明度公司的定价效率改善更为显著，支持假说2。",
+    "text": "为检验假说2，从五个维度衡量公司信息透明度特征，构造信息透明度综合指标InfoScore分组。低InfoScore组政策前β均值0.727、R²均值0.477；政策后β升至0.994（变动0.267，1%显著为正）、R²降至0.406（变动-0.071，1%显著为负）。高InfoScore组β同样上升、R²下降，但幅度较小。回归结果显示Post×Low_InfoScore对β系数为正、对R²系数为负且显著，表明低信息透明度公司的定价效率改善更为显著，支持假说2。",
+    "search_summary": "低信息透明度公司β由0.727升至0.994、R²由0.477降至0.406，改善幅度显著大于高透明度公司，支持H2。",
+    "keywords": [
+      "信息透明度",
+      "异质性",
+      "InfoScore",
+      "定价效率改善"
+    ],
+    "question_coverage": [
+      "哪些公司定价效率改善更显著？"
+    ],
+    "evidence_quote": "低信息透明度公司……定价效率改善更为显著，支持假说2。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c09",
+    "chunk_id": "gu_c09",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "五、机制分析",
+    "subsection": "公司层面涨跌停的事件研究",
+    "page": 197,
+    "chunk_type": "result",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。参考Kim and Rhee(1997)方法，筛选政策前涨跌停与政策后价格变动幅度超10%的事件进行事件研究。价格发现推迟效应（表5）：政策前涨停后一天超额收益1.784%、累计超额收益CAR(1,2)与CAR(1,5)为正；政策后次日直接反转至-0.891%，CAR(1,2)、CAR(1,5)、CAR(1,10)分别为-0.869%、-2.190%、-4.876%，大幅价格事件后续价格反转。波动性外溢效应（表6）与交易干扰效应（表7，换手率1.099）同样支持交易行为延后得到缓解，均支持假说1。",
+    "text": "参考Kim and Rhee(1997)方法，筛选政策前涨跌停与政策后价格变动幅度超10%的事件进行事件研究。价格发现推迟效应（表5）：政策前涨停后一天超额收益1.784%、累计超额收益CAR(1,2)与CAR(1,5)为正；政策后次日直接反转至-0.891%，CAR(1,2)、CAR(1,5)、CAR(1,10)分别为-0.869%、-2.190%、-4.876%，大幅价格事件后续价格反转。波动性外溢效应（表6）与交易干扰效应（表7，换手率1.099）同样支持交易行为延后得到缓解，均支持假说1。",
+    "search_summary": "事件研究显示政策后涨停事件次日超额收益反转为-0.891%、CAR(1,10)达-4.876%，换手率下降，验证价格推迟、波动外溢与交易干扰机制。",
+    "keywords": [
+      "事件研究",
+      "价格发现推迟",
+      "波动性外溢",
+      "交易干扰",
+      "累计超额收益"
+    ],
+    "question_coverage": [
+      "涨跌幅放宽的作用机制是什么？"
+    ],
+    "evidence_quote": "政策后涨停事件次日超额收益直接反转至-0.891%……支持了价格发现推迟假说。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "gu_c10",
+    "chunk_id": "gu_c10",
+    "paper_id": "gu",
+    "title": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究",
+    "authors": [
+      "顾明",
+      "曾力",
+      "陈海强",
+      "倪博"
+    ],
+    "journal": "金融研究",
+    "year": 2022,
+    "volume": null,
+    "issue": "第11期（总第509期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "六、进一步讨论与结论",
+    "subsection": null,
+    "page": 201,
+    "chunk_type": "conclusion",
+    "content": "交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究。稳健性检验包括剔除政策冲击日（2020-08-17至08-28）、采用替代定价效率代理变量、基于日内5分钟高频数据估计政策前后涨跌停事件附近的磁力效应与波动集聚/波动溢出，结论均稳健。本文结论为：涨跌幅限制放宽显著提升市场定价效率，机制在于缓解交易干扰、避免过度交易延后、缓解波动性外溢与价格发现推迟；建议对满足流动性要求的股票进一步放宽限价幅度，完善市场化交易制度。",
+    "text": "稳健性检验包括剔除政策冲击日（2020-08-17至08-28）、采用替代定价效率代理变量、基于日内5分钟高频数据估计政策前后涨跌停事件附近的磁力效应与波动集聚/波动溢出，结论均稳健。本文结论为：涨跌幅限制放宽显著提升市场定价效率，机制在于缓解交易干扰、避免过度交易延后、缓解波动性外溢与价格发现推迟；建议对满足流动性要求的股票进一步放宽限价幅度，完善市场化交易制度。",
+    "search_summary": "稳健性检验（剔除政策冲击日、替代代理变量、日内5分钟高频磁力效应）结论稳健；建议对满足流动性要求的股票放宽限价。",
+    "keywords": [
+      "稳健性检验",
+      "磁力效应",
+      "高频数据",
+      "政策启示"
+    ],
+    "question_coverage": [
+      "研究结论与政策启示是什么？"
+    ],
+    "evidence_quote": "涨跌幅限制放宽显著提升市场定价效率……建议对满足流动性要求的股票放宽限价。",
+    "citation": "顾明、曾力、陈海强、倪博，2022：《交易限制与股票市场定价效率——基于创业板涨跌幅限制放宽的准自然实验研究》，《金融研究》第11期（总第509期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c01",
+    "chunk_id": "liujie_c01",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "摘要",
+    "subsection": null,
+    "page": 189,
+    "chunk_type": "abstract",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。涨停的股票能否被交易公开信息披露取决于收益率排名中的随机因素，与股票的基本面特征无关。本文利用这一机制设计自然实验检验了投资者关注对股价的影响。实证结果显示交易公开信息披露使股票受到投资者更多的关注，增加了小额资金的净流入，减少了大额资金的净流入和股价的短期收益率，抑制了股价短期波动率，同时降低了股价在长期发生反转的可能性。频繁登上交易公开信息的知名营业部买入的股票受到更多关注，相应的市场反应也更加显著。",
+    "text": "涨停的股票能否被交易公开信息披露取决于收益率排名中的随机因素，与股票的基本面特征无关。本文利用这一机制设计自然实验检验了投资者关注对股价的影响。实证结果显示交易公开信息披露使股票受到投资者更多的关注，增加了小额资金的净流入，减少了大额资金的净流入和股价的短期收益率，抑制了股价短期波动率，同时降低了股价在长期发生反转的可能性。频繁登上交易公开信息的知名营业部买入的股票受到更多关注，相应的市场反应也更加显著。",
+    "search_summary": "利用涨停股是否被龙虎榜披露取决于收益率排名随机因素设计自然实验，发现投资者关注增加小额净流入、抑制波动与长期反转。",
+    "keywords": [
+      "投资者关注",
+      "自然实验",
+      "交易公开信息",
+      "市场反应",
+      "信息不对称"
+    ],
+    "question_coverage": [
+      "投资者关注如何影响股价？"
+    ],
+    "evidence_quote": "监管性信息披露引发的投资者关注通过降低市场信息不对称抑制了股价反转。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c02",
+    "chunk_id": "liujie_c02",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "一、引言",
+    "subsection": null,
+    "page": 189,
+    "chunk_type": "introduction",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。投资者关注对资产价格的影响长期以来受到学术界、监管层及资产管理从业者的高度关注。心理学与行为金融学文献指出投资者的注意力和信息处理能力是有限的。吸引关注的市场事件会让投资者投入更多注意力关注自己的资产组合、更积极地进行交易，从而对股票价格产生影响（Yuan, 2015）。Barber and Odean(2008)指出个人交易者缺乏足够能力在投资过程中挑选股票，倾向于购买能吸引其注意力的股票。",
+    "text": "投资者关注对资产价格的影响长期以来受到学术界、监管层及资产管理从业者的高度关注。心理学与行为金融学文献指出投资者的注意力和信息处理能力是有限的。吸引关注的市场事件会让投资者投入更多注意力关注自己的资产组合、更积极地进行交易，从而对股票价格产生影响（Yuan, 2015）。Barber and Odean(2008)指出个人交易者缺乏足够能力在投资过程中挑选股票，倾向于购买能吸引其注意力的股票。",
+    "search_summary": "投资者注意力有限，吸引关注的事件使投资者更积极交易，影响股价（Yuan 2015; Barber and Odean 2008）。",
+    "keywords": [
+      "有限注意力",
+      "投资者关注",
+      "交易行为",
+      "Barber and Odean"
+    ],
+    "question_coverage": [
+      "为何投资者关注会影响股价？"
+    ],
+    "evidence_quote": "吸引关注的市场事件会让投资者投入更多注意力关注自己的资产组合，更积极地进行交易。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c03",
+    "chunk_id": "liujie_c03",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "一、引言",
+    "subsection": null,
+    "page": 190,
+    "chunk_type": "introduction",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。文献中使用了丰富多样的方式识别引发投资者关注的事件：财务操作（Graham and Kumar, 2006）、交易所特定规则（Seasholes and Wu, 2007; 冯旭南, 2017）、超额成交量（Barber and Odean, 2008; Loh, 2010）、新闻头条与媒体报道（Yuan, 2015）。但关于投资者关注对资产定价的影响尚未达成共识：一部分认为关注吸引噪声交易者、提高波动率；另一部分认为关注提高价格发现能力、降低信息不对称、使市场更有效。本文借助交易公开信息提供的自然实验设定，剔除了关注事件背后的基本面影响。",
+    "text": "文献中使用了丰富多样的方式识别引发投资者关注的事件：财务操作（Graham and Kumar, 2006）、交易所特定规则（Seasholes and Wu, 2007; 冯旭南, 2017）、超额成交量（Barber and Odean, 2008; Loh, 2010）、新闻头条与媒体报道（Yuan, 2015）。但关于投资者关注对资产定价的影响尚未达成共识：一部分认为关注吸引噪声交易者、提高波动率；另一部分认为关注提高价格发现能力、降低信息不对称、使市场更有效。本文借助交易公开信息提供的自然实验设定，剔除了关注事件背后的基本面影响。",
+    "search_summary": "文献用财务操作、交易所规则、超额成交量、新闻头条等识别关注事件，但对关注影响定价的结论尚未统一。",
+    "keywords": [
+      "文献综述",
+      "关注事件识别",
+      "噪声交易者",
+      "价格发现"
+    ],
+    "question_coverage": [
+      "现有文献如何度量投资者关注？"
+    ],
+    "evidence_quote": "本文借助于交易所披露的交易公开信息所提供的自然实验设定，剔除了引起投资者关注事件背后的基本面影响。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c04",
+    "chunk_id": "liujie_c04",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "二、数据和研究设计",
+    "subsection": "（一）制度背景",
+    "page": 191,
+    "chunk_type": "method",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。证券交易公开信息（俗称“股票龙虎榜”）由交易所每天收盘后对外发布当天存在特定情形的股票交易信息。本文利用的特定披露情形是日收盘价格涨幅偏离值达到+7%的前3（5）只股票。由于国内实行涨跌停板制度（正常股票日涨跌幅不超过10%），大部分交易日因涨幅偏离值上榜的股票均涨停；而未能上榜的股票中同样有一部分涨停，仅因涨停板制度中回报率计算的小数位微小差异未能排进前3（5）名。这种微小差异完全是收益率计算中的随机因素造成，与股票基本面无关。",
+    "text": "证券交易公开信息（俗称“股票龙虎榜”）由交易所每天收盘后对外发布当天存在特定情形的股票交易信息。本文利用的特定披露情形是日收盘价格涨幅偏离值达到+7%的前3（5）只股票。由于国内实行涨跌停板制度（正常股票日涨跌幅不超过10%），大部分交易日因涨幅偏离值上榜的股票均涨停；而未能上榜的股票中同样有一部分涨停，仅因涨停板制度中回报率计算的小数位微小差异未能排进前3（5）名。这种微小差异完全是收益率计算中的随机因素造成，与股票基本面无关。",
+    "search_summary": "龙虎榜披露涨幅偏离值达+7%的前3(5)只股票；涨停股是否上榜取决于收益率小数位的随机差异，与基本面无关。",
+    "keywords": [
+      "龙虎榜",
+      "制度背景",
+      "涨跌停板",
+      "随机因素",
+      "披露规则"
+    ],
+    "question_coverage": [
+      "自然实验如何构造？"
+    ],
+    "evidence_quote": "这种微小的差异完全是收益率计算中的随机因素造成的，与股票基本面等不存在联系。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c05",
+    "chunk_id": "liujie_c05",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "二、数据和研究设计",
+    "subsection": "（二）样本选择与数据来源",
+    "page": 192,
+    "chunk_type": "method",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。本文选取2007—2015年沪深交易所交易公开信息中披露的所有涨停A股上市公司作为实验组，添加未被披露的其他涨停个股作为对照组。数据包括：证券交易公开信息（经恒生聚源GILDATA整理）、股票交易与公司财务数据（CSMAR、RESSET）。剔除事件后5个交易日内再次涨停、发布盈余公告、股本变动、并购重组等影响异常收益率事件的样本；同一交易日必须同时存在实验组与对照组。筛选后样本包含9年内2759家上市公司的40260条观测，实验组占32.2%、对照组占67.8%。",
+    "text": "本文选取2007—2015年沪深交易所交易公开信息中披露的所有涨停A股上市公司作为实验组，添加未被披露的其他涨停个股作为对照组。数据包括：证券交易公开信息（经恒生聚源GILDATA整理）、股票交易与公司财务数据（CSMAR、RESSET）。剔除事件后5个交易日内再次涨停、发布盈余公告、股本变动、并购重组等影响异常收益率事件的样本；同一交易日必须同时存在实验组与对照组。筛选后样本包含9年内2759家上市公司的40260条观测，实验组占32.2%、对照组占67.8%。",
+    "search_summary": "样本为2007-2015年沪深涨停A股，2759家公司40260条观测，实验组32.2%、对照组67.8%。",
+    "keywords": [
+      "样本选择",
+      "数据来源",
+      "GILDATA",
+      "CSMAR",
+      "RESSET"
+    ],
+    "question_coverage": [
+      "样本范围与规模如何？"
+    ],
+    "evidence_quote": "筛选后的样本中包含了9年时间内，共计2759家上市公司的40260条观测数据。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c06",
+    "chunk_id": "liujie_c06",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "二、数据和研究设计",
+    "subsection": "（三）变量定义与研究设计",
+    "page": 193,
+    "chunk_type": "method",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。采用事件研究法，事件前第125至前21个交易日为估计期，事件后5个交易日为事件期。投资者关注用累计超额百度搜索指数（exBDIdx）与累计超额换手率（CAT）度量。资金流向用大额（单笔超1000万元）与小额（单笔不超100万元）交易累计净流入比例度量。股价收益率用累计超额收益率（CAR），波动率用基于CAPM的异质波动率（IdioVol），长期反转用Reverse虚拟变量（5日CAR为正且200日CAR为负）。",
+    "text": "采用事件研究法，事件前第125至前21个交易日为估计期，事件后5个交易日为事件期。投资者关注用累计超额百度搜索指数（exBDIdx）与累计超额换手率（CAT）度量。资金流向用大额（单笔超1000万元）与小额（单笔不超100万元）交易累计净流入比例度量。股价收益率用累计超额收益率（CAR），波动率用基于CAPM的异质波动率（IdioVol），长期反转用Reverse虚拟变量（5日CAR为正且200日CAR为负）。",
+    "search_summary": "事件研究法，估计期事件前125至前21日、事件期后5日；用百度搜索指数、超额换手率、资金流向、CAR、异质波动率等度量。",
+    "keywords": [
+      "事件研究",
+      "百度搜索指数",
+      "超额换手率",
+      "CAR",
+      "异质波动率"
+    ],
+    "question_coverage": [
+      "如何度量投资者关注与市场反应？"
+    ],
+    "evidence_quote": "选取事件前第125个交易日到此前第21个交易日作为估计期，选取事件后5个交易日作为事件期。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c07",
+    "chunk_id": "liujie_c07",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "三、实证方法与结果",
+    "subsection": "（一）投资者关注",
+    "page": 198,
+    "chunk_type": "result",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。采用OLS回归考察交易公开信息披露与投资者关注的关系。表4第1、2列显示，实验组事件后5个交易日累计超额百度搜索指数比对照组高约0.122千次，累计超额换手率高约2.3倍，统计显著且具经济意义。交易公开信息的披露使实验组股票受到更多市场关注，假设1得到证实。",
+    "text": "采用OLS回归考察交易公开信息披露与投资者关注的关系。表4第1、2列显示，实验组事件后5个交易日累计超额百度搜索指数比对照组高约0.122千次，累计超额换手率高约2.3倍，统计显著且具经济意义。交易公开信息的披露使实验组股票受到更多市场关注，假设1得到证实。",
+    "search_summary": "实验组超额百度搜索指数高0.122千次、超额换手率高2.3倍，交易公开信息披露使股票受到更多关注，H1成立。",
+    "keywords": [
+      "投资者关注",
+      "百度搜索指数",
+      "超额换手率",
+      "假设1"
+    ],
+    "question_coverage": [
+      "披露是否带来更多关注？"
+    ],
+    "evidence_quote": "实验组股票事件后5个交易日的累计超额百度搜索指数比对照组高约0.122千次。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c08",
+    "chunk_id": "liujie_c08",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "三、实证方法与结果",
+    "subsection": "（二）市场表现",
+    "page": 199,
+    "chunk_type": "result",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。实验组小额交易净流入比例比对照组高0.5%，大额交易净流入比例低1.5%，假设2A得到证实。事件期累计超额收益率实验组比对照组低1.641%，异质波动率低3.9%，假设2B、2C得到验证。Probit模型边际效应显示实验组股价反转概率比对照组低4.35%，且统计显著。",
+    "text": "实验组小额交易净流入比例比对照组高0.5%，大额交易净流入比例低1.5%，假设2A得到证实。事件期累计超额收益率实验组比对照组低1.641%，异质波动率低3.9%，假设2B、2C得到验证。Probit模型边际效应显示实验组股价反转概率比对照组低4.35%，且统计显著。",
+    "search_summary": "实验组小额净流入高0.5%、大额净流入低1.5%，CAR低1.641%、异质波动率低3.9%、反转概率低4.35%，H2A/2B/2C成立。",
+    "keywords": [
+      "资金流向",
+      "CAR",
+      "异质波动率",
+      "股价反转",
+      "市场表现"
+    ],
+    "question_coverage": [
+      "投资者关注对市场表现有何影响？"
+    ],
+    "evidence_quote": "实验组在事件期内累计超额收益率显著低于对照组，5个交易日的累计差值为1.641%。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c09",
+    "chunk_id": "liujie_c09",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "三、实证方法与结果",
+    "subsection": "信息不对称中介机制",
+    "page": 201,
+    "chunk_type": "result",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。借鉴LLorente et al.(2001)和Jin and Myers(2006)，用事件前后5个交易日LMSW指数与R²的变化值度量信息不对称程度变化，采用Baron and Kenny(1986)逐步检验。结果显示：交易公开信息披露能够降低信息不对称程度；信息不对称降低能够减少股价反转概率；控制信息不对称变化后披露对反转的影响系数下降但幅度有限，说明信息不对称下降是投资者关注减少股价反转概率的中介途径之一，假设2D得到验证。",
+    "text": "借鉴LLorente et al.(2001)和Jin and Myers(2006)，用事件前后5个交易日LMSW指数与R²的变化值度量信息不对称程度变化，采用Baron and Kenny(1986)逐步检验。结果显示：交易公开信息披露能够降低信息不对称程度；信息不对称降低能够减少股价反转概率；控制信息不对称变化后披露对反转的影响系数下降但幅度有限，说明信息不对称下降是投资者关注减少股价反转概率的中介途径之一，假设2D得到验证。",
+    "search_summary": "以LMSW指数与R²变化度量信息不对称，Baron-Kenny逐步检验表明信息不对称下降是关注抑制股价反转的中介途径，H2D成立。",
+    "keywords": [
+      "信息不对称",
+      "中介效应",
+      "Baron-Kenny",
+      "LMSW指数",
+      "股价反转"
+    ],
+    "question_coverage": [
+      "投资者关注的作用机制是什么？"
+    ],
+    "evidence_quote": "信息不对称程度的下降是投资者关注减少股价反转概率的中介途径之一。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c10",
+    "chunk_id": "liujie_c10",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "三、实证方法与结果",
+    "subsection": "（三）知名营业部",
+    "page": 201,
+    "chunk_type": "result",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。样本区间内出现12669家营业部的731360次上榜记录，其中机构席位占约10%；除机构席位外上榜次数最多的前20家营业部累计占比约7.4%，定义为知名营业部。表7显示知名营业部净买入的股票超额百度搜索指数比对照组高约0.262（0.058+0.204）千次、超额换手率高约2.994（1.978+1.016）倍、短期收益率低2.036%（1.457%+0.579%）、波动率低5.2%（3.3%+1.9%），反转概率无显著差异，假设3部分得到证实。",
+    "text": "样本区间内出现12669家营业部的731360次上榜记录，其中机构席位占约10%；除机构席位外上榜次数最多的前20家营业部累计占比约7.4%，定义为知名营业部。表7显示知名营业部净买入的股票超额百度搜索指数比对照组高约0.262（0.058+0.204）千次、超额换手率高约2.994（1.978+1.016）倍、短期收益率低2.036%（1.457%+0.579%）、波动率低5.2%（3.3%+1.9%），反转概率无显著差异，假设3部分得到证实。",
+    "search_summary": "前20家知名营业部净买入的股票受到额外更多关注，短期收益率与波动率更低，反转概率无显著差异，H3部分成立。",
+    "keywords": [
+      "知名营业部",
+      "TopSeat",
+      "龙虎榜",
+      "异质性"
+    ],
+    "question_coverage": [
+      "知名营业部有何额外影响？"
+    ],
+    "evidence_quote": "知名营业部净买入的股票受到投资者额外更多的关注，短期股价收益率和波动率更低。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c11",
+    "chunk_id": "liujie_c11",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "四、稳健性分析",
+    "subsection": null,
+    "page": 202,
+    "chunk_type": "result",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。第一，事件期时间窗口选择：检验事件后3个交易日及20个交易日的股价表现，结论与正文一致。第二，双重差分（DID）：以1996年12月16日涨跌停板制度与2007年新版交易公开信息制度为政策时点，引入制度虚拟变量、披露虚拟变量及两者交叉项，DID检验结果支持结论稳健性。",
+    "text": "第一，事件期时间窗口选择：检验事件后3个交易日及20个交易日的股价表现，结论与正文一致。第二，双重差分（DID）：以1996年12月16日涨跌停板制度与2007年新版交易公开信息制度为政策时点，引入制度虚拟变量、披露虚拟变量及两者交叉项，DID检验结果支持结论稳健性。",
+    "search_summary": "稳健性：更换事件窗口（3日/20日）结论一致；DID方法以2007年制度实施为政策时点，结果支持结论稳健。",
+    "keywords": [
+      "稳健性",
+      "事件窗口",
+      "DID",
+      "政策时点"
+    ],
+    "question_coverage": [
+      "结论是否稳健？"
+    ],
+    "evidence_quote": "DID方法的检验结果同样支持了本文研究结论的稳健性。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "liujie_c12",
+    "chunk_id": "liujie_c12",
+    "paper_id": "liujie",
+    "title": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验",
+    "authors": [
+      "刘杰",
+      "陈佳",
+      "刘力"
+    ],
+    "journal": "金融研究",
+    "year": 2019,
+    "volume": null,
+    "issue": "第11期（总第473期）",
+    "pages": "189-206",
+    "doi": null,
+    "section": "五、结论",
+    "subsection": null,
+    "page": 203,
+    "chunk_type": "conclusion",
+    "content": "投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验。本文利用决定涨停股票能否登上龙虎榜的偶然因素设计自然实验，检验投资者关注对股价走势的影响。发现投资者关注使上榜股票受到更多关注，短期内有更高网络搜索度与超额换手率；吸引小额资金净流入、抑制大额资金净流入，降低短期收益率与波动率，并通过降低信息不对称减少长期反转可能性。研究为通过规范信息披露制度与投资者教育降低信息不对称、提高市场定价效率提供了依据。",
+    "text": "本文利用决定涨停股票能否登上龙虎榜的偶然因素设计自然实验，检验投资者关注对股价走势的影响。发现投资者关注使上榜股票受到更多关注，短期内有更高网络搜索度与超额换手率；吸引小额资金净流入、抑制大额资金净流入，降低短期收益率与波动率，并通过降低信息不对称减少长期反转可能性。研究为通过规范信息披露制度与投资者教育降低信息不对称、提高市场定价效率提供了依据。",
+    "search_summary": "投资者关注降低信息不对称、抑制股价过度波动、提高市场定价效率，为规范信息披露与投资者教育提供依据。",
+    "keywords": [
+      "结论",
+      "信息不对称",
+      "定价效率",
+      "政策启示"
+    ],
+    "question_coverage": [
+      "研究结论与政策含义是什么？"
+    ],
+    "evidence_quote": "交易公开信息实现了提高市场效率、降低信息不对称、避免股价过度波动的作用。",
+    "citation": "刘杰、陈佳、刘力，2019：《投资者关注与市场反应——来自中国证券交易所交易公开信息的自然实验》，《金融研究》第11期（总第473期），189-206。",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c01",
+    "chunk_id": "barber_c01",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "Abstract",
+    "subsection": null,
+    "page": 785,
+    "chunk_type": "abstract",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. We test and confirm the hypothesis that individual investors are net buyers of attention-grabbing stocks, e.g., stocks in the news, stocks experiencing high abnormal trading volume, and stocks with extreme one-day returns. Attention-driven buying results from the difficulty that investors have searching the thousands of stocks they can potentially buy. Individual investors do not face the same search problem when selling because they tend to sell only stocks they already own.",
+    "text": "We test and confirm the hypothesis that individual investors are net buyers of attention-grabbing stocks, e.g., stocks in the news, stocks experiencing high abnormal trading volume, and stocks with extreme one-day returns. Attention-driven buying results from the difficulty that investors have searching the thousands of stocks they can potentially buy. Individual investors do not face the same search problem when selling because they tend to sell only stocks they already own.",
+    "search_summary": "检验并证实个人投资者是吸引注意力股票（新闻、高异常成交量、极端收益）的净买入者。",
+    "keywords": [
+      "attention",
+      "individual investors",
+      "net buyers",
+      "news",
+      "abnormal volume"
+    ],
+    "question_coverage": [
+      "个人投资者是否净买入吸引注意力的股票？"
+    ],
+    "evidence_quote": "Preferences determine choices after attention has determined the choice set.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c02",
+    "chunk_id": "barber_c02",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "Introduction",
+    "subsection": null,
+    "page": 786,
+    "chunk_type": "introduction",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. When buying a stock, investors face a formidable search problem: there are thousands of common stocks from which to choose, and human beings have bounded rationality. One way to make the search manageable is to limit the choice set. Odean (1999) proposes that investors limit their search to stocks that have recently caught their attention. Investors do not buy all stocks that catch their attention; however, for the most part, they only buy stocks that do so.",
+    "text": "When buying a stock, investors face a formidable search problem: there are thousands of common stocks from which to choose, and human beings have bounded rationality. One way to make the search manageable is to limit the choice set. Odean (1999) proposes that investors limit their search to stocks that have recently caught their attention. Investors do not buy all stocks that catch their attention; however, for the most part, they only buy stocks that do so.",
+    "search_summary": "买入时投资者面对数千只股票的搜索问题，通过将选择集限定在近期吸引注意力的股票来管理。",
+    "keywords": [
+      "search problem",
+      "attention",
+      "choice set",
+      "bounded rationality"
+    ],
+    "question_coverage": [
+      "投资者如何解决买入的搜索问题？"
+    ],
+    "evidence_quote": "Investors do not buy all stocks that catch their attention; however, for the most part, they only buy stocks that do so.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c03",
+    "chunk_id": "barber_c03",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "Introduction",
+    "subsection": null,
+    "page": 787,
+    "chunk_type": "introduction",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Two factors mitigate the search problem for individual investors when they want to sell: most hold relatively few common stocks, and most sell only stocks they already own (they do not sell short). The argument that attention is a major factor in buying but not selling does not apply with equal force to institutional investors, who face a significant search problem when selling (they routinely sell short and own many more stocks), and for whom attention is not as scarce a resource.",
+    "text": "Two factors mitigate the search problem for individual investors when they want to sell: most hold relatively few common stocks, and most sell only stocks they already own (they do not sell short). The argument that attention is a major factor in buying but not selling does not apply with equal force to institutional investors, who face a significant search problem when selling (they routinely sell short and own many more stocks), and for whom attention is not as scarce a resource.",
+    "search_summary": "卖出时个人投资者只持有少数股票且不卖空，搜索问题较小；机构投资者卖出时搜索问题更大且注意力不那么稀缺。",
+    "keywords": [
+      "selling",
+      "short selling",
+      "institutional investors",
+      "search problem"
+    ],
+    "question_coverage": [
+      "买入与卖出的搜索问题有何差异？"
+    ],
+    "evidence_quote": "Attention is not as scarce a resource for institutional investors as it is for individuals.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c04",
+    "chunk_id": "barber_c04",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "Introduction",
+    "subsection": null,
+    "page": 787,
+    "chunk_type": "hypothesis",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. The three proxies for whether investors were paying attention to a firm are: (i) a stock's abnormal daily trading volume; (ii) the stock's (previous) one-day return; and (iii) whether the firm appeared in that day's news. The prediction is that individual investors will actively buy stocks on high-attention days, and that they will be net buyers. For every buyer there must be a seller, so professional investors are anticipated to exhibit a lower tendency to buy on high-attention days.",
+    "text": "The three proxies for whether investors were paying attention to a firm are: (i) a stock's abnormal daily trading volume; (ii) the stock's (previous) one-day return; and (iii) whether the firm appeared in that day's news. The prediction is that individual investors will actively buy stocks on high-attention days, and that they will be net buyers. For every buyer there must be a seller, so professional investors are anticipated to exhibit a lower tendency to buy on high-attention days.",
+    "search_summary": "注意力的三个代理变量：异常日成交量、前一日收益、当日是否有新闻；预测个人投资者在高关注日净买入。",
+    "keywords": [
+      "attention proxies",
+      "abnormal volume",
+      "return",
+      "news",
+      "net buying"
+    ],
+    "question_coverage": [
+      "如何度量一只股票吸引注意力的程度？"
+    ],
+    "evidence_quote": "Individual investors tend to be net buyers on high-attention days.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c05",
+    "chunk_id": "barber_c05",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "2. Data",
+    "subsection": null,
+    "page": 790,
+    "chunk_type": "method",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Four datasets are analyzed: a large discount brokerage (78,000 households, Jan 1991–Dec 1996), a small discount brokerage (14,667 accounts, Jan 1996–Jun 1999), a large full-service retail brokerage (665,533 investors, 30 months ending Jun 1999), and the Plexus Group (43 institutional money managers classified as momentum, value, and diversified, Jan 1993–Mar 1996). Analysis focuses on common stock purchases and sales.",
+    "text": "Four datasets are analyzed: a large discount brokerage (78,000 households, Jan 1991–Dec 1996), a small discount brokerage (14,667 accounts, Jan 1996–Jun 1999), a large full-service retail brokerage (665,533 investors, 30 months ending Jun 1999), and the Plexus Group (43 institutional money managers classified as momentum, value, and diversified, Jan 1993–Mar 1996). Analysis focuses on common stock purchases and sales.",
+    "search_summary": "四套数据：大型折扣券商、小型折扣券商、大型零售券商（个人投资者）与Plexus Group（机构基金经理）。",
+    "keywords": [
+      "data",
+      "discount brokerage",
+      "retail brokerage",
+      "Plexus Group",
+      "money managers"
+    ],
+    "question_coverage": [
+      "研究使用了哪些数据集？"
+    ],
+    "evidence_quote": "We analyze investor trading data drawn from four sources.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c06",
+    "chunk_id": "barber_c06",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "3. Sort Methodology",
+    "subsection": "3.1 Volume sorts",
+    "page": 792,
+    "chunk_type": "method",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Abnormal trading volume for stock i on day t is AV_it = V_it / V̄_it, where V_it is dollar volume and V̄_it is average volume over the prior 252 trading days. Each day stocks are sorted into deciles on abnormal volume (the top decile split into two vingtiles). For each investor type, buy-sell imbalance is BSI_pt = (ΣN_Bit − ΣN_Sit)/(ΣN_Bit + ΣN_Sit), computed by number and by value of trades.",
+    "text": "Abnormal trading volume for stock i on day t is AV_it = V_it / V̄_it, where V_it is dollar volume and V̄_it is average volume over the prior 252 trading days. Each day stocks are sorted into deciles on abnormal volume (the top decile split into two vingtiles). For each investor type, buy-sell imbalance is BSI_pt = (ΣN_Bit − ΣN_Sit)/(ΣN_Bit + ΣN_Sit), computed by number and by value of trades.",
+    "search_summary": "异常成交量AV=V_it/V̄_it（252日平均），按十分位分组并计算买卖不平衡BSI=(买入-卖出)/(买入+卖出)。",
+    "keywords": [
+      "abnormal volume",
+      "buy-sell imbalance",
+      "decile",
+      "sort methodology"
+    ],
+    "question_coverage": [
+      "买卖不平衡如何计算？"
+    ],
+    "evidence_quote": "We calculate the time series mean of the daily buy-sell imbalances for the days that we have trading data.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c07",
+    "chunk_id": "barber_c07",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "4.1 Volume sorts",
+    "subsection": null,
+    "page": 797,
+    "chunk_type": "result",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Investors at the large discount brokerage display the greatest attention-driven buying. By number of trades, buy-sell imbalance is −18.15% for the lowest volume decile and +29.5% for the highest volume vingtile; by value, −16.28% to +17.67%. Buy-sell imbalances rise nearly monotonically with trading volume. Institutional money managers exhibit the opposite tendency — greater imbalances on low-volume days than high-volume days, especially value managers.",
+    "text": "Investors at the large discount brokerage display the greatest attention-driven buying. By number of trades, buy-sell imbalance is −18.15% for the lowest volume decile and +29.5% for the highest volume vingtile; by value, −16.28% to +17.67%. Buy-sell imbalances rise nearly monotonically with trading volume. Institutional money managers exhibit the opposite tendency — greater imbalances on low-volume days than high-volume days, especially value managers.",
+    "search_summary": "大型折扣券商按笔数买卖不平衡从-18.15%（最低成交量）升至+29.5%（最高成交量），机构投资者呈相反趋势。",
+    "keywords": [
+      "volume sorts",
+      "buy-sell imbalance",
+      "individual vs institutional"
+    ],
+    "question_coverage": [
+      "成交量分组下买卖不平衡如何变化？"
+    ],
+    "evidence_quote": "Buy-sell imbalances rise nearly monotonically with trading volume.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c08",
+    "chunk_id": "barber_c08",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "4.2 Returns sorts",
+    "subsection": null,
+    "page": 800,
+    "chunk_type": "result",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Buy-sell imbalance is U-shaped when stocks are sorted on previous-day return. For the large discount brokerage, by number of trades the imbalance is 29.4% for the worst-return vingtile, drops to 1.8% in the eighth decile, and rises back to 24% for the best-return vingtile; by value, 29.1%, −8.6%, and 11.1%. Momentum managers dump yesterday's losers and buy winners; value managers do the opposite.",
+    "text": "Buy-sell imbalance is U-shaped when stocks are sorted on previous-day return. For the large discount brokerage, by number of trades the imbalance is 29.4% for the worst-return vingtile, drops to 1.8% in the eighth decile, and rises back to 24% for the best-return vingtile; by value, 29.1%, −8.6%, and 11.1%. Momentum managers dump yesterday's losers and buy winners; value managers do the opposite.",
+    "search_summary": "按前一日收益分组，买卖不平衡呈U形（最差29.4%、中间1.8%、最好24%），动量/价值基金经理反应相反。",
+    "keywords": [
+      "return sorts",
+      "U-shaped",
+      "momentum",
+      "value managers"
+    ],
+    "question_coverage": [
+      "收益分组下买卖不平衡有何特征？"
+    ],
+    "evidence_quote": "The U-shaped pattern is most pronounced for investors at the large discount brokerage.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c09",
+    "chunk_id": "barber_c09",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "4.3 News sorts",
+    "subsection": null,
+    "page": 801,
+    "chunk_type": "result",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Investors are much more likely to be net buyers of stocks that are in the news. By number of trades, the large discount brokerage imbalance is 2.70% for stocks out of the news and 9.35% for stocks in the news; at the large retail brokerage, −1.84% versus 16.17%. Conditional on return sign, imbalances for individual investors are always greater on news days than no-news days.",
+    "text": "Investors are much more likely to be net buyers of stocks that are in the news. By number of trades, the large discount brokerage imbalance is 2.70% for stocks out of the news and 9.35% for stocks in the news; at the large retail brokerage, −1.84% versus 16.17%. Conditional on return sign, imbalances for individual investors are always greater on news days than no-news days.",
+    "search_summary": "有新闻股票的买卖不平衡显著高于无新闻股票（大折扣券商2.70%对9.35%），个人投资者更倾向净买入新闻股票。",
+    "keywords": [
+      "news sorts",
+      "buy-sell imbalance",
+      "net buyers"
+    ],
+    "question_coverage": [
+      "新闻对买卖行为有何影响？"
+    ],
+    "evidence_quote": "Investors are much more likely to be net buyers of stocks that are in the news than those that are not.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c10",
+    "chunk_id": "barber_c10",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "4.4 Volume, return, and news sorts",
+    "subsection": null,
+    "page": 803,
+    "chunk_type": "result",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. Analysis of interaction effects (partitioning on abnormal volume, previous-day return, and news) shows that abnormal trading volume is the single best indicator of attention; returns come in second; the simple news metric is the least informative indicator of attention.",
+    "text": "Analysis of interaction effects (partitioning on abnormal volume, previous-day return, and news) shows that abnormal trading volume is the single best indicator of attention; returns come in second; the simple news metric is the least informative indicator of attention.",
+    "search_summary": "交互效应分析表明异常成交量是注意力最好的单一指标，收益次之，新闻指标信息量最弱。",
+    "keywords": [
+      "interaction",
+      "abnormal volume",
+      "attention measure"
+    ],
+    "question_coverage": [
+      "哪个指标最能度量注意力？"
+    ],
+    "evidence_quote": "Abnormal trading volume is our single best indicator of attention.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c11",
+    "chunk_id": "barber_c11",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "5. Alternative Hypothesis",
+    "subsection": null,
+    "page": 809,
+    "chunk_type": "result",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. An alternative explanation is that short-selling constraints (and heterogeneous beliefs) drive the results. This is addressed by partitioning on stocks already owned (Table 5) and on stocks with/without exchange-traded options. Attention-driven buying remains, indicating that short-selling constraints do not fully explain the findings.",
+    "text": "An alternative explanation is that short-selling constraints (and heterogeneous beliefs) drive the results. This is addressed by partitioning on stocks already owned (Table 5) and on stocks with/without exchange-traded options. Attention-driven buying remains, indicating that short-selling constraints do not fully explain the findings.",
+    "search_summary": "卖空约束与异质信念不能完全解释结果；已持有股票与有无期权分组下注意力驱动买入依然存在。",
+    "keywords": [
+      "short-sale constraints",
+      "alternative hypothesis",
+      "robustness"
+    ],
+    "question_coverage": [
+      "卖空约束能否解释结果？"
+    ],
+    "evidence_quote": "Short-selling constraints (and heterogeneity of beliefs) do not fully explain our findings.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "barber_c12",
+    "chunk_id": "barber_c12",
+    "paper_id": "barber",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "authors": [
+      "Brad M. Barber",
+      "Terrance Odean"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2008,
+    "volume": 21,
+    "issue": "2",
+    "pages": "785-818",
+    "doi": "10.1093/rfs/hhm079",
+    "section": "6. Conclusion",
+    "subsection": null,
+    "page": 812,
+    "chunk_type": "conclusion",
+    "content": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors. We find that individual investors display attention-driven buying: they are net buyers on high-volume days, following extreme one-day returns, and when stocks are in the news. Attention-driven buying is similar for large- and small-cap stocks. Institutional investors — especially value investors — do not display attention-driven buying. These patterns do not generate superior returns; most investors will benefit from buying and holding a well-diversified portfolio.",
+    "text": "We find that individual investors display attention-driven buying: they are net buyers on high-volume days, following extreme one-day returns, and when stocks are in the news. Attention-driven buying is similar for large- and small-cap stocks. Institutional investors — especially value investors — do not display attention-driven buying. These patterns do not generate superior returns; most investors will benefit from buying and holding a well-diversified portfolio.",
+    "search_summary": "个人投资者表现出注意力驱动买入，机构投资者（尤其价值型）没有；该行为不产生超额收益，建议买入持有分散化组合。",
+    "keywords": [
+      "conclusion",
+      "attention-driven buying",
+      "diversification"
+    ],
+    "question_coverage": [
+      "研究结论与投资建议是什么？"
+    ],
+    "evidence_quote": "All that glitters is not gold.",
+    "citation": "Barber, B. M., and Odean, T., 2008, \"All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors\", The Review of Financial Studies, 21(2), 785-818.",
+    "confidence": "high",
+    "review_required": false
+  },
+  {
+    "id": "jt_c01",
+    "chunk_id": "jt_c01",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "Abstract",
+    "subsection": null,
+    "page": 65,
+    "chunk_type": "abstract",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. This paper documents that strategies which buy stocks that have performed well in the past and sell stocks that have performed poorly in the past generate significant positive returns over 3- to 12-month holding periods. We find that the profitability of these strategies are not due to their systematic risk or to delayed stock price reactions to common factors. However, part of the abnormal returns generated in the first year after portfolio formation dissipates in the following two years. A similar pattern of returns around the earnings announcements of past winners and losers is also documented.",
+    "text": "This paper documents that strategies which buy stocks that have performed well in the past and sell stocks that have performed poorly in the past generate significant positive returns over 3- to 12-month holding periods. We find that the profitability of these strategies are not due to their systematic risk or to delayed stock price reactions to common factors. However, part of the abnormal returns generated in the first year after portfolio formation dissipates in the following two years. A similar pattern of returns around the earnings announcements of past winners and losers is also documented.",
+    "search_summary": "买入过去赢家、卖出过去输家的动量策略在3-12个月持有期内获得显著正收益，非系统风险或共同因子延迟反应所致。",
+    "keywords": [
+      "momentum",
+      "relative strength",
+      "winners",
+      "losers",
+      "market efficiency"
+    ],
+    "question_coverage": [
+      "动量策略能否产生超额收益？"
+    ],
+    "evidence_quote": "Strategies which buy stocks that have performed well in the past and sell stocks that have performed poorly generate significant positive returns over 3- to 12-month holding periods.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c02",
+    "chunk_id": "jt_c02",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "Introduction",
+    "subsection": null,
+    "page": 65,
+    "chunk_type": "introduction",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. A popular view is that individuals tend to overreact to information. De Bondt and Thaler (1985, 1987) suggest stock prices also overreact, implying contrarian strategies (buying past losers and selling past winners) achieve abnormal returns. However, the interpretation of their results is debated — some argue they can be explained by systematic risk and the size effect, and since long-term losers outperform winners only in Januaries, it is unclear whether the results reflect overreaction. More recent papers (Jegadeesh, 1990; Lehmann, 1990) document shorter-term (weekly/monthly) return reversals.",
+    "text": "A popular view is that individuals tend to overreact to information. De Bondt and Thaler (1985, 1987) suggest stock prices also overreact, implying contrarian strategies (buying past losers and selling past winners) achieve abnormal returns. However, the interpretation of their results is debated — some argue they can be explained by systematic risk and the size effect, and since long-term losers outperform winners only in Januaries, it is unclear whether the results reflect overreaction. More recent papers (Jegadeesh, 1990; Lehmann, 1990) document shorter-term (weekly/monthly) return reversals.",
+    "search_summary": "De Bondt and Thaler(1985,1987)主张长期过度反应，但解释存疑；短期反转证据来自Jegadeesh(1990)与Lehmann(1990)。",
+    "keywords": [
+      "overreaction",
+      "contrarian",
+      "De Bondt and Thaler",
+      "return reversal"
+    ],
+    "question_coverage": [
+      "过度反应与反转文献如何？"
+    ],
+    "evidence_quote": "De Bondt and Thaler show that over 3- to 5-year holding periods stocks that performed poorly achieve higher returns.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c03",
+    "chunk_id": "jt_c03",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "Introduction",
+    "subsection": null,
+    "page": 67,
+    "chunk_type": "introduction",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. The early literature on market efficiency focused on relative strength strategies that buy past winners and sell past losers. Levy (1967) claims a trading rule buying stocks with current prices substantially above their 27-week average realizes significant abnormal returns; Jensen and Bennington (1970) attribute Levy's result to selection bias. This paper analyzes relative strength strategies over 3- to 12-month horizons for NYSE and AMEX stocks over 1965-1989, and decomposes profits into sources to evaluate their relative importance.",
+    "text": "The early literature on market efficiency focused on relative strength strategies that buy past winners and sell past losers. Levy (1967) claims a trading rule buying stocks with current prices substantially above their 27-week average realizes significant abnormal returns; Jensen and Bennington (1970) attribute Levy's result to selection bias. This paper analyzes relative strength strategies over 3- to 12-month horizons for NYSE and AMEX stocks over 1965-1989, and decomposes profits into sources to evaluate their relative importance.",
+    "search_summary": "早期文献关注相对强弱策略（Levy 1967），Jensen and Bennington(1970)归因于选择偏差；本文分析3-12个月动量策略。",
+    "keywords": [
+      "relative strength",
+      "Levy",
+      "selection bias",
+      "NYSE",
+      "AMEX"
+    ],
+    "question_coverage": [
+      "相对强弱策略的早期研究如何？"
+    ],
+    "evidence_quote": "This paper provides an analysis of relative strength trading strategies over 3- to 12-month horizons.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c04",
+    "chunk_id": "jt_c04",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "I. Trading Strategies",
+    "subsection": null,
+    "page": 68,
+    "chunk_type": "method",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. The strategies select stocks based on their returns over the past 1, 2, 3, or 4 quarters, with holding periods varying from 1 to 4 quarters, giving 16 strategies; a second set of 16 strategies skips a week between formation and holding periods to avoid bid-ask spread, price pressure, and lagged reaction effects. Portfolios have overlapping holding periods: a J-month/K-month strategy ranks stocks in ascending order on past J-month returns each month, forms ten equally weighted decile portfolios, buys the top (winner) decile and sells the bottom (loser) decile.",
+    "text": "The strategies select stocks based on their returns over the past 1, 2, 3, or 4 quarters, with holding periods varying from 1 to 4 quarters, giving 16 strategies; a second set of 16 strategies skips a week between formation and holding periods to avoid bid-ask spread, price pressure, and lagged reaction effects. Portfolios have overlapping holding periods: a J-month/K-month strategy ranks stocks in ascending order on past J-month returns each month, forms ten equally weighted decile portfolios, buys the top (winner) decile and sells the bottom (loser) decile.",
+    "search_summary": "构造J月/K月动量策略（J,K∈{3,6,9,12}），含跳一周与重叠持有期的32种策略，按过去收益排序买入赢家卖出输家。",
+    "keywords": [
+      "trading strategy",
+      "formation period",
+      "holding period",
+      "decile portfolio"
+    ],
+    "question_coverage": [
+      "动量策略如何构造？"
+    ],
+    "evidence_quote": "The strategies we examine include portfolios with overlapping holding periods.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c05",
+    "chunk_id": "jt_c05",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "I. Trading Strategies",
+    "subsection": null,
+    "page": 69,
+    "chunk_type": "result",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. Table I reports that the returns of all 32 zero-cost (winners minus losers) portfolios are positive, and all are statistically significant except the 3-month/3-month strategy that does not skip a week. The most successful zero-cost strategy selects stocks on previous 12-month returns and holds for 3 months, yielding 1.31% per month with no lag and 1.49% per month with a one-week lag. The 6-month formation period produces returns of about 1% per month regardless of holding period.",
+    "text": "Table I reports that the returns of all 32 zero-cost (winners minus losers) portfolios are positive, and all are statistically significant except the 3-month/3-month strategy that does not skip a week. The most successful zero-cost strategy selects stocks on previous 12-month returns and holds for 3 months, yielding 1.31% per month with no lag and 1.49% per month with a one-week lag. The 6-month formation period produces returns of about 1% per month regardless of holding period.",
+    "search_summary": "32种零成本组合收益全为正且多数显著；12月/3月策略月收益1.31%（无滞后）与1.49%（跳一周），6月形成期约1%。",
+    "keywords": [
+      "zero-cost portfolio",
+      "12-month/3-month",
+      "profitability"
+    ],
+    "question_coverage": [
+      "动量策略收益如何？"
+    ],
+    "evidence_quote": "The most successful zero-cost strategy yields 1.31% per month when there is no time lag and 1.49% per month when there is a 1-week lag.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c06",
+    "chunk_id": "jt_c06",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "III. Sources of Profits",
+    "subsection": "A. A Simple One-Factor Model",
+    "page": 71,
+    "chunk_type": "method",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. Under a one-factor model, WRSS (weighted relative strength strategy) profits decompose into three terms: E[(r̄_t − r̄̄_t)(r̄_{t−1} − r̄̄_{t−1})] = σ²_μ + σ²_b·cov(f_t, f_{t−1}) + cov(ē_t, ē_{t−1}) — the cross-sectional dispersion in expected returns, the potential to time the factor, and the average serial covariance of idiosyncratic components. If profits come from the first two terms they may be compensation for bearing systematic risk; if from the third term, they suggest market inefficiency.",
+    "text": "Under a one-factor model, WRSS (weighted relative strength strategy) profits decompose into three terms: E[(r̄_t − r̄̄_t)(r̄_{t−1} − r̄̄_{t−1})] = σ²_μ + σ²_b·cov(f_t, f_{t−1}) + cov(ē_t, ē_{t−1}) — the cross-sectional dispersion in expected returns, the potential to time the factor, and the average serial covariance of idiosyncratic components. If profits come from the first two terms they may be compensation for bearing systematic risk; if from the third term, they suggest market inefficiency.",
+    "search_summary": "WRSS利润分解为期望收益离散、因子择时、特质成分序列协方差三项；第三项为正意味着市场无效。",
+    "keywords": [
+      "decomposition",
+      "WRSS",
+      "expected returns",
+      "factor timing",
+      "idiosyncratic"
+    ],
+    "question_coverage": [
+      "动量利润来源于哪里？"
+    ],
+    "evidence_quote": "If the superior performance is due to the third term, then the results would suggest market inefficiency.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c07",
+    "chunk_id": "jt_c07",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "III. Sources of Profits",
+    "subsection": "C. The Serial Covariance of 6-Month Returns",
+    "page": 73,
+    "chunk_type": "result",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. The serial covariance of 6-month returns of the equally weighted index is negative (−0.0028), which would reduce relative strength profits and indicates that factor portfolio return serial correlation is unlikely to be the source of profits. The serial covariance of market model residuals for individual stocks is on average positive (0.0012), suggesting relative strength profits may arise from stocks underreacting to firm-specific information.",
+    "text": "The serial covariance of 6-month returns of the equally weighted index is negative (−0.0028), which would reduce relative strength profits and indicates that factor portfolio return serial correlation is unlikely to be the source of profits. The serial covariance of market model residuals for individual stocks is on average positive (0.0012), suggesting relative strength profits may arise from stocks underreacting to firm-specific information.",
+    "search_summary": "等权指数6个月收益序列协方差为负(-0.0028)排除因子择时；市场模型残差序列协方差为正(0.0012)支持对特质信息的反应不足。",
+    "keywords": [
+      "serial covariance",
+      "factor timing",
+      "underreaction",
+      "idiosyncratic"
+    ],
+    "question_coverage": [
+      "利润是否来自因子择时或特质信息反应不足？"
+    ],
+    "evidence_quote": "The serial covariance of market model residuals for individual stocks are on average positive (0.0012).",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c08",
+    "chunk_id": "jt_c08",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "III. Sources of Profits",
+    "subsection": "D. Lead-Lag Effects and Relative Strength Profits",
+    "page": 74,
+    "chunk_type": "result",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. To test whether profits arise from a lead-lag relationship in stock prices (as in Lo and MacKinlay, 1990), the paper regresses relative strength profits on the squared lagged factor portfolio return. The estimated coefficient is −2.29 (autocorrelation-consistent t = −1.74) over 1965-1989, reliably negative, indicating that if the lead-lag effect did contribute, it is not the source of the profits.",
+    "text": "To test whether profits arise from a lead-lag relationship in stock prices (as in Lo and MacKinlay, 1990), the paper regresses relative strength profits on the squared lagged factor portfolio return. The estimated coefficient is −2.29 (autocorrelation-consistent t = −1.74) over 1965-1989, reliably negative, indicating that if the lead-lag effect did contribute, it is not the source of the profits.",
+    "search_summary": "回归检验领先-滞后效应系数为负(-2.29)，排除共同因子延迟反应的领先-滞后解释。",
+    "keywords": [
+      "lead-lag effect",
+      "Lo and MacKinlay",
+      "common factor"
+    ],
+    "question_coverage": [
+      "领先-滞后效应能否解释利润？"
+    ],
+    "evidence_quote": "This reliably negative relation between the relative strength profits and the squared lagged factor returns is inconsistent with the lead-lag effect.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c09",
+    "chunk_id": "jt_c09",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "IV. Size- and Beta-Based Subsamples",
+    "subsection": null,
+    "page": 76,
+    "chunk_type": "result",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. Implementing the 6-month/6-month strategy within size-based (small/medium/large) and beta-based (low/medium/high) subsamples yields abnormal returns of approximately the same magnitude as the full sample, indicating the profitability is not confined to any particular subsample and providing additional evidence that profits are not due to differences in expected returns.",
+    "text": "Implementing the 6-month/6-month strategy within size-based (small/medium/large) and beta-based (low/medium/high) subsamples yields abnormal returns of approximately the same magnitude as the full sample, indicating the profitability is not confined to any particular subsample and providing additional evidence that profits are not due to differences in expected returns.",
+    "search_summary": "在规模与beta子样本内实施策略，超额收益与全样本相当，说明利润不局限于特定子样本。",
+    "keywords": [
+      "size",
+      "beta",
+      "subsamples",
+      "profitability"
+    ],
+    "question_coverage": [
+      "利润是否局限于特定子样本？"
+    ],
+    "evidence_quote": "The observed abnormal returns are of approximately the same magnitude when the strategies are implemented on the various subsamples of stocks.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c10",
+    "chunk_id": "jt_c10",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "VI. Event-Time Returns",
+    "subsection": null,
+    "page": 82,
+    "chunk_type": "result",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. Tracking the zero-cost 6-month/6-month portfolio in event time (Table VII), the first month return is −0.25% (insignificant), returns in months 2-12 are positive (cumulative +9.51% by month 12, t=3.67), and returns in months 13-36 are negative, so the cumulative return declines to about 5.5% by month 36. The positive cumulative return over the first 12 months dissipates almost entirely by month 24.",
+    "text": "Tracking the zero-cost 6-month/6-month portfolio in event time (Table VII), the first month return is −0.25% (insignificant), returns in months 2-12 are positive (cumulative +9.51% by month 12, t=3.67), and returns in months 13-36 are negative, so the cumulative return declines to about 5.5% by month 36. The positive cumulative return over the first 12 months dissipates almost entirely by month 24.",
+    "search_summary": "事件时间分析：第2-12月正收益（累计+9.51%），第13-36月负收益，首年超额收益在随后两年大部分消散。",
+    "keywords": [
+      "event time",
+      "cumulative return",
+      "dissipation",
+      "post-formation"
+    ],
+    "question_coverage": [
+      "动量利润随时间如何演变？"
+    ],
+    "evidence_quote": "The positive cumulative return over the first 12 months dissipates almost entirely by month 24.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c11",
+    "chunk_id": "jt_c11",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "VIII. Earnings Announcement Dates",
+    "subsection": null,
+    "page": 87,
+    "chunk_type": "result",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. Around quarterly earnings announcements (Table IX), the 3-day announcement returns of past winners exceed those of past losers by over 0.7% on average in each of the first 6 months (statistically significant), turn significantly negative in months 11-18 (averaging about −0.7%), and are close to zero thereafter. This pattern is similar to Bernard and Thomas (1990), consistent with biased market expectations.",
+    "text": "Around quarterly earnings announcements (Table IX), the 3-day announcement returns of past winners exceed those of past losers by over 0.7% on average in each of the first 6 months (statistically significant), turn significantly negative in months 11-18 (averaging about −0.7%), and are close to zero thereafter. This pattern is similar to Bernard and Thomas (1990), consistent with biased market expectations.",
+    "search_summary": "盈余公告日：前6个月赢家3日公告收益比输家高0.7%以上，第11-18月显著为负，与Bernard and Thomas(1990)一致。",
+    "keywords": [
+      "earnings announcement",
+      "Bernard and Thomas",
+      "market expectations"
+    ],
+    "question_coverage": [
+      "盈余公告日收益有何规律？"
+    ],
+    "evidence_quote": "For the first 6 months the announcement date returns of the past winners exceed those of the past losers by over 0.7% on average.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  },
+  {
+    "id": "jt_c12",
+    "chunk_id": "jt_c12",
+    "paper_id": "jt",
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1993,
+    "volume": 48,
+    "issue": "1",
+    "pages": "65-91",
+    "doi": "10.1111/j.1540-6261.1993.tb04702.x",
+    "section": "IX. Conclusions",
+    "subsection": null,
+    "page": 89,
+    "chunk_type": "conclusion",
+    "content": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency. Trading strategies that buy past winners and sell past losers realize significant abnormal returns over 1965-1989 (the 6-month/6-month strategy earns a compounded excess return of 12.01% per year). The profits are not due to systematic risk or lead-lag effects, but are consistent with delayed price reactions to firm-specific information. The initial positive and later negative returns suggest interpretations of reversals as overreaction and persistence as underreaction are overly simplistic; the results are consistent with positive-feedback trading (DeLong et al., 1990) or underreaction to short-term information combined with overreaction to long-term information.",
+    "text": "Trading strategies that buy past winners and sell past losers realize significant abnormal returns over 1965-1989 (the 6-month/6-month strategy earns a compounded excess return of 12.01% per year). The profits are not due to systematic risk or lead-lag effects, but are consistent with delayed price reactions to firm-specific information. The initial positive and later negative returns suggest interpretations of reversals as overreaction and persistence as underreaction are overly simplistic; the results are consistent with positive-feedback trading (DeLong et al., 1990) or underreaction to short-term information combined with overreaction to long-term information.",
+    "search_summary": "6月/6月策略年化超额收益12.01%；利润来自对特质信息的反应不足，初始正收益随后反转，支持正反馈交易或短期反应不足。",
+    "keywords": [
+      "conclusion",
+      "underreaction",
+      "positive feedback",
+      "market efficiency"
+    ],
+    "question_coverage": [
+      "研究结论是什么？"
+    ],
+    "evidence_quote": "The evidence is consistent with delayed price reactions to firm-specific information.",
+    "citation": "Jegadeesh, N., and Titman, S., 1993, \"Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency\", The Journal of Finance, 48(1), 65-91.",
+    "confidence": "medium",
+    "review_required": true
+  }
+]

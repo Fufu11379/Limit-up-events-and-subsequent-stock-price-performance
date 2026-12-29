@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>复现报告｜涨停板事件与股价后续表现</title>
+<style>
+:root{
+  --bg1:#eef2f7; --bg2:#e2e9f3; --ink:#1a2233; --ink2:#4a5568; --mut:#7c8aa0;
+  --card:rgba(255,255,255,0.62); --card2:rgba(255,255,255,0.42);
+  --line:rgba(255,255,255,0.7); --border:rgba(120,140,170,0.18);
+  --acc:#2563eb; --ok:#0e9f6e; --okbg:#e7f7f0; --warn:#b45309;
+  --red:#dc2626; --green:#059669;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+  color:var(--ink); line-height:1.65; min-height:100vh;
+  background:
+    radial-gradient(1200px 600px at 12% -8%, rgba(96,165,250,0.28), transparent 60%),
+    radial-gradient(1000px 560px at 100% 4%, rgba(168,85,247,0.22), transparent 55%),
+    radial-gradient(900px 600px at 55% 110%, rgba(52,211,153,0.20), transparent 60%),
+    linear-gradient(160deg,var(--bg1),var(--bg2));
+  padding:48px 20px 72px;
+  backdrop-filter:blur(2px);
+}
+.wrap{max-width:960px;margin:0 auto}
+.card{
+  background:var(--card); border:1px solid var(--border); border-radius:22px;
+  box-shadow:0 12px 40px rgba(30,50,90,0.10), inset 0 1px 0 var(--line);
+  backdrop-filter:blur(20px) saturate(160%); -webkit-backdrop-filter:blur(20px) saturate(160%);
+  padding:32px 34px; margin-bottom:26px;
+}
+h1{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.35}
+.sub{color:var(--ink2);font-size:14px;margin-top:8px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;
+  padding:6px 14px;border-radius:999px;background:var(--okbg);color:var(--ok);margin-top:14px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+h2{font-size:18px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+h2 .tag{font-size:12px;font-weight:600;color:#fff;background:var(--acc);
+  padding:2px 9px;border-radius:6px;letter-spacing:.02em}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 12px;text-align:center;border-bottom:1px solid var(--border)}
+th{font-weight:600;color:var(--ink2);font-size:13px;background:var(--card2)}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:none}
+.gold{color:var(--mut);font-size:13px}
+.act{font-weight:600}
+.hit{color:var(--ok);font-weight:700}
+.num{font-variant-numeric:tabular-nums;font-family:'SF Mono',ui-monospace,'JetBrains Mono',Consolas,monospace}
+.grp{color:var(--ink2);font-size:12px;margin:6px 0 10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:720px){.grid2{grid-template-columns:1fr}}
+.fig{background:rgba(255,255,255,0.5);border:1px solid var(--border);border-radius:14px;padding:14px;text-align:center}
+.fig img{max-width:100%;height:auto;border-radius:8px}
+.fig p{font-size:13px;color:var(--ink2);margin-top:10px;font-weight:600}
+.concl{font-size:22px;font-weight:800;color:var(--ok)}
+.concl-line{font-size:14px;color:var(--ink2);margin-top:10px}
+.link-card{background:linear-gradient(135deg,rgba(37,99,235,0.10),rgba(168,85,247,0.10));
+  border:1px solid rgba(37,99,235,0.22)}
+.link-box{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}
+.link-box a{font-size:14px;color:var(--acc);text-decoration:none;font-weight:600;word-break:break-all}
+.link-box a:hover{text-decoration:underline}
+.copy-btn{flex-shrink:0;font-size:13px;font-weight:600;color:#fff;background:var(--acc);
+  border:none;border-radius:9px;padding:9px 18px;cursor:pointer;transition:.15s}
+.copy-btn:hover{background:#1d4ed8}
+.foot{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <h1>复现报告｜涨停板事件与股价后续表现：注意力效应还是套利限制？</h1>
+    <div class="sub">数据处理流水线复现 · 全部实证结果与「黄金数字」比对 · 执行时间 2026-12-23</div>
+    <span class="badge"><span class="dot"></span>复现成功 · 校验点 A/B/C 全部一致</span>
+  </div>
+
+  <div class="card link-card">
+    <h2>🔗 复现链接</h2>
+    <div class="link-box">
+      <a id="link" href="" target="_blank" rel="noopener"></a>
+      <button class="copy-btn" onclick="copyLink()">复制链接</button>
+    </div>
+    <div class="sub" style="margin-top:10px">点击打开 WorkBuddy 复现会话，或复制链接分享。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag">A</span> 事件研究与截面回归（process.js）</h2>
+    <div class="grp">事件研究：涨停后各窗口累计超额收益</div>
+    <table>
+      <tr><th>指标</th><th>黄金数字</th><th>实际值</th><th>判定</th></tr>
+      <tr><td>涨停事件样本数</td><td class="num">46812</td><td class="num act">46812</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,5) 均值 / t</td><td class="num">0.0073 / 11.87</td><td class="num act">0.0073 / 11.87</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,10) 均值 / t</td><td class="num">0.0014 / 1.83</td><td class="num act">0.0014 / 1.83</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,20) 均值 / t</td><td class="num">−0.0071 / −7.54</td><td class="num act">−0.0071 / −7.54</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,60) 均值 / t</td><td class="num">−0.0312 / −25.38</td><td class="num act">−0.0312 / −25.38</td><td class="hit">✅</td></tr>
+    </table>
+    <div class="grp" style="margin-top:18px">截面回归（CAR(1,20) 全控制，N=36310）</div>
+    <table>
+      <tr><th>变量</th><th>黄金数字</th><th>实际值</th><th>判定</th></tr>
+      <tr><td>OneBoard</td><td class="num">0.0541 (t=6.22)</td><td class="num act">0.0541 (6.22)</td><td class="hit">✅</td></tr>
+      <tr><td>Size</td><td class="num">−0.0217 (t=−12.11)</td><td class="num act">−0.0217 (−12.11)</td><td class="hit">✅</td></tr>
+      <tr><td>Mom</td><td class="num">0.0133 (t=5.11)</td><td class="num act">0.0133 (5.11)</td><td class="hit">✅</td></tr>
+      <tr><td>Vol</td><td class="num">−0.7928 (t=−7.22)</td><td class="num act">−0.7928 (−7.22)</td><td class="hit">✅</td></tr>
+      <tr><td>Margin</td><td class="num">0.0442 (t=13.09)</td><td class="num act">0.0442 (13.09)</td><td class="hit">✅</td></tr>
+      <tr><td>样本量</td><td class="num">36310</td><td class="num act">36310</td><td class="hit">✅</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag">B</span> 异质性与 R²/F（compute_extra.js）</h2>
+    <table>
+      <tr><th>指标</th><th>黄金数字</th><th>实际值</th><th>判定</th></tr>
+      <tr><td>大市值 CAR(1,20)</td><td class="num">≈ −1.14%</td><td class="num act">−1.14%</td><td class="hit">✅</td></tr>
+      <tr><td>小市值 CAR(1,20)</td><td class="num">≈ −0.01%</td><td class="num act">−0.01%</td><td class="hit">✅</td></tr>
+      <tr><td>高波动 vs 低波动</td><td class="gold">高波动反转更强</td><td class="num act">−0.85% vs −0.30%</td><td class="hit">✅</td></tr>
+      <tr><td>R² / F（四列）</td><td class="num">0.0083/61.12<br>0.0102/41.75<br>0.0042/30.71<br>0.0178/73.20</td><td class="num act">逐项一致</td><td class="hit">✅</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag">C</span> 双向聚类稳健性（compute_twoway_month.js）</h2>
+    <table>
+      <tr><th>指标</th><th>黄金数字</th><th>实际值</th><th>判定</th></tr>
+      <tr><td>CAR(1,5) OneBoard t</td><td class="num">≈ 8.21</td><td class="num act">8.21</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,5) Margin t</td><td class="num">≈ 3.58</td><td class="num act">3.58</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,20) OneBoard t</td><td class="num">≈ 5.93</td><td class="num act">5.93</td><td class="hit">✅</td></tr>
+      <tr><td>CAR(1,20) Margin t</td><td class="num">≈ 3.10</td><td class="num act">3.10</td><td class="hit">✅</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>📊 图表核对</h2>
+    <div class="grid2">
+      <div class="fig"><img src="data:image/png;base64," alt="图1 CAR走势"><p>图1 涨停后累计超额收益（CAR）走势</p></div>
+      <div class="fig"><img src="data:image/png;base64," alt="图2 注意力"><p>图2 注意力机制：一字板 vs 非一字板 CAR(1,5)</p></div>
+      <div class="fig" style="grid-column:1/-1;max-width:520px;margin:0 auto"><img src="data:image/png;base64," alt="图3 套利限制"><p>图3 套利限制机制：融资融券标的 vs 非标的 CAR(1,20)</p></div>
+    </div>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <div class="concl">最终结论：一致 ✅</div>
+    <div class="concl-line">校验点 A、B、C 全部命中黄金数字（浮点末位误差 &lt; 0.0001）；图表数值与正文一致；输出文件齐全、事件样本数据行 46812。</div>
+  </div>
+
+  <div class="foot">复现流水线：process.js → compute_extra.js → compute_twoway_month.js（脚本零改动）</div>
+</div>
+
+<script>
+function copyLink(){
+  const url=document.getElementById('link').href;
+  navigator.clipboard.writeText(url).then(()=>{
+    const b=document.querySelector('.copy-btn'); b.textContent='已复制'; 
+    setTimeout(()=>b.textContent='复制链接',1500);
+  }).catch(()=>{
+    const ta=document.createElement('textarea'); ta.value=url; document.body.appendChild(ta);
+    ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+    const b=document.querySelector('.copy-btn'); b.textContent='已复制';
+    setTimeout(()=>b.textContent='复制链接',1500);
+  });
+}
+</script>
+</body>
+</html>

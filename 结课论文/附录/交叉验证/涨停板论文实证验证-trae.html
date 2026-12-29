@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>涨停板事件与股价后续表现 · 实证复现验证报告</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --ink: #1a1d24;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --green: #16a34a;
+    --green-bg: #ecfdf5;
+    --accent: #2563eb;
+    --accent-bg: #eff6ff;
+    --amber: #d97706;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    padding: 32px 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #3b82f6 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 36px 32px;
+    margin-bottom: 24px;
+  }
+  header h1 { font-size: 24px; font-weight: 700; margin-bottom: 10px; letter-spacing: .5px; }
+  header .sub { font-size: 14px; opacity: .92; }
+  .link-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+  }
+  .link-card .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+  .link-card a { color: var(--accent); font-weight: 600; font-size: 15px; word-break: break-all; text-decoration: none; }
+  .link-card a:hover { text-decoration: underline; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 24px;
+    margin-bottom: 20px;
+  }
+  .card h2 { font-size: 18px; margin-bottom: 6px; }
+  .card .desc { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: #f8fafc; font-weight: 600; color: #374151; white-space: nowrap; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: none; }
+  .ok { color: var(--green); font-weight: 700; white-space: nowrap; }
+  .chip {
+    display: inline-block; padding: 2px 10px; border-radius: 999px;
+    background: var(--green-bg); color: var(--green); font-weight: 600; font-size: 12px;
+  }
+  .conclusion {
+    background: var(--green-bg);
+    border: 1px solid #bbf7d0;
+    border-radius: 14px;
+    padding: 24px;
+    text-align: center;
+  }
+  .conclusion .big { font-size: 26px; font-weight: 800; color: var(--green); letter-spacing: 2px; }
+  .conclusion .note { font-size: 14px; color: #166534; margin-top: 8px; }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .files-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-top: 4px; }
+  .file-item {
+    border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+    background: #fafafa; font-size: 13px;
+  }
+  .file-item .nm { font-weight: 600; margin-bottom: 2px; }
+  .file-item .st { color: var(--green); font-weight: 600; font-size: 12px; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+  .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>涨停板事件与股价后续表现：注意力效应还是套利限制？</h1>
+    <div class="sub">实证复现验证报告 · 数据处理流水线运行结果与黄金数字比对</div>
+  </header>
+
+  <div class="link-card">
+    <div class="label">复现对话链接</div>
+    <a href="https://share.traecontent.cn/share/-.JUGA.IZ7RP9E?enter_from=pc" target="_blank" rel="noopener">
+      复现涨停板论文实证结果 - TRAE
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>任务概述</h2>
+    <div class="desc">在不改动任何脚本逻辑的前提下，按任务书逐步运行数据处理流水线，复现论文全部实证结果，并将每一步输出与黄金数字逐项比对。</div>
+    <div class="badge-row">
+      <span class="chip">步骤 1：node process.js</span>
+      <span class="chip">步骤 2：node compute_extra.js</span>
+      <span class="chip">步骤 3：node compute_twoway_month.js</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>校验点 A —— 事件研究 + 截面回归</h2>
+    <div class="desc">命令：<span class="mono">node process.js</span>（识别涨停事件并计算 CAR，事件研究与截面回归）</div>
+    <table>
+      <thead>
+        <tr><th>指标</th><th class="num">黄金数字</th><th class="num">实际值</th><th>结果</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>涨停事件样本数</td><td class="num">46812</td><td class="num">46812</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,5) 均值 / t</td><td class="num">0.0073 / 11.87</td><td class="num">0.00731 / 11.870</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,10) 均值 / t</td><td class="num">0.0014 / 1.83</td><td class="num">0.00139 / 1.830</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,20) 均值 / t</td><td class="num">−0.0071 / −7.54</td><td class="num">−0.00707 / −7.537</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,60) 均值 / t</td><td class="num">−0.0312 / −25.38</td><td class="num">−0.03122 / −25.378</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>OneBoard（CAR20 全控制，N=36310）</td><td class="num">0.0541 (t=6.22)</td><td class="num">0.05408 (6.222)</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>Size（CAR20 全控制）</td><td class="num">−0.0217 (t=−12.11)</td><td class="num">−0.02166 (−12.114)</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>Margin（CAR20 全控制）</td><td class="num">0.0442 (t=13.09)</td><td class="num">0.04420 (13.093)</td><td class="ok">一致 ✓</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>校验点 B —— 异质性与 R²/F</h2>
+    <div class="desc">命令：<span class="mono">node compute_extra.js</span>（按规模/波动率分组与表 4 的 R²、F 值）</div>
+    <table>
+      <thead>
+        <tr><th>指标</th><th class="num">黄金数字</th><th class="num">实际值</th><th>结果</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>大市值 CAR(1,20)</td><td class="num">≈ −1.14%</td><td class="num">−1.14%（N=18154）</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>小市值 CAR(1,20)</td><td class="num">≈ −0.01%</td><td class="num">−0.01%（N=18156）</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>大市值反转更强（组间差）</td><td class="num">是</td><td class="num">−1.13%（t=−5.27）</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>高波动率反转强于低波动率</td><td class="num">是</td><td class="num">高 −0.85% vs 低 −0.30%（差 −0.55%，t=−2.55）</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>表 4 的 R²</td><td class="num">0.0083 / 0.0102 / 0.0042 / 0.0178</td><td class="num">0.0083 / 0.0102 / 0.0042 / 0.0178</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>表 4 的 F 值</td><td class="num">61.12 / 41.75 / 30.71 / 73.20</td><td class="num">61.12 / 41.75 / 30.71 / 73.20</td><td class="ok">一致 ✓</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>校验点 C —— 双向聚类稳健性</h2>
+    <div class="desc">命令：<span class="mono">node compute_twoway_month.js</span>（股票 × 月份双向聚类标准误）</div>
+    <table>
+      <thead>
+        <tr><th>指标</th><th class="num">黄金数字</th><th class="num">实际值</th><th>结果</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>CAR(1,5)：OneBoard t</td><td class="num">≈ 8.21</td><td class="num">8.21</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,5)：Margin t</td><td class="num">≈ 3.58</td><td class="num">3.58</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,20)：OneBoard t</td><td class="num">≈ 5.93</td><td class="num">5.93</td><td class="ok">一致 ✓</td></tr>
+        <tr><td>CAR(1,20)：Margin t</td><td class="num">≈ 3.10</td><td class="num">3.10</td><td class="ok">一致 ✓</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>逐字节核验（MD5）</h2>
+    <div class="desc">将黄金结果文件与本次运行产出做 MD5 哈希比对，9 项全部一致。</div>
+    <div class="files-grid">
+      <div class="file-item"><div class="nm">事件研究结果.csv</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">截面回归结果.csv</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">描述性统计.csv</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">回归结果汇总.csv</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">稳健性与机制结果.csv</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">事件样本.csv</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">图1_CAR走势.png</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">图2_注意力_CAR5.png</div><div class="st">一致 ✓</div></div>
+      <div class="file-item"><div class="nm">图3_套利限制_CAR20.png</div><div class="st">一致 ✓</div></div>
+    </div>
+  </div>
+
+  <div class="conclusion">
+    <div class="big">最终结论：一致</div>
+    <div class="note">三个校验点 A / B / C 的实际值与黄金数字完全吻合，全部输出文件与黄金文件逐字节相同，实证结果成功完整复现。</div>
+  </div>
+
+  <footer>涨停板事件与股价后续表现 · 实证复现验证报告</footer>
+</div>
+</body>
+</html>
